@@ -1,0 +1,574 @@
+{
+    "training_timestamp": "2026-10-30 21:07:18",
+    "dataset_records": 30000,
+    "train_records": 24000,
+    "test_records": 6000,
+    "tasks": {
+        "sentiment": {
+            "best_algorithm": "MultinomialNB",
+            "classes": [
+                "Negative",
+                "Neutral",
+                "Positive"
+            ],
+            "test_accuracy": 1.0,
+            "all_models": {
+                "MultinomialNB": {
+                    "cv_mean_accuracy": 1.0,
+                    "cv_std_accuracy": 0.0,
+                    "test_accuracy": 1.0,
+                    "test_precision_macro": 1.0,
+                    "test_recall_macro": 1.0,
+                    "test_f1_macro": 1.0,
+                    "test_f1_weighted": 1.0,
+                    "fit_time_seconds": 5.4,
+                    "classification_report": "              precision    recall  f1-score   support\n\n    Negative     1.0000    1.0000    1.0000      2514\n     Neutral     1.0000    1.0000    1.0000      1303\n    Positive     1.0000    1.0000    1.0000      2183\n\n    accuracy                         1.0000      6000\n   macro avg     1.0000    1.0000    1.0000      6000\nweighted avg     1.0000    1.0000    1.0000      6000\n",
+                    "confusion_matrix": [
+                        [
+                            2514,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1303,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            2183
+                        ]
+                    ],
+                    "classes": [
+                        "Negative",
+                        "Neutral",
+                        "Positive"
+                    ]
+                },
+                "LogisticRegression": {
+                    "cv_mean_accuracy": 1.0,
+                    "cv_std_accuracy": 0.0,
+                    "test_accuracy": 1.0,
+                    "test_precision_macro": 1.0,
+                    "test_recall_macro": 1.0,
+                    "test_f1_macro": 1.0,
+                    "test_f1_weighted": 1.0,
+                    "fit_time_seconds": 4.73,
+                    "classification_report": "              precision    recall  f1-score   support\n\n    Negative     1.0000    1.0000    1.0000      2514\n     Neutral     1.0000    1.0000    1.0000      1303\n    Positive     1.0000    1.0000    1.0000      2183\n\n    accuracy                         1.0000      6000\n   macro avg     1.0000    1.0000    1.0000      6000\nweighted avg     1.0000    1.0000    1.0000      6000\n",
+                    "confusion_matrix": [
+                        [
+                            2514,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1303,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            2183
+                        ]
+                    ],
+                    "classes": [
+                        "Negative",
+                        "Neutral",
+                        "Positive"
+                    ]
+                },
+                "LinearSVC": {
+                    "cv_mean_accuracy": 1.0,
+                    "cv_std_accuracy": 0.0,
+                    "test_accuracy": 1.0,
+                    "test_precision_macro": 1.0,
+                    "test_recall_macro": 1.0,
+                    "test_f1_macro": 1.0,
+                    "test_f1_weighted": 1.0,
+                    "fit_time_seconds": 4.84,
+                    "classification_report": "              precision    recall  f1-score   support\n\n    Negative     1.0000    1.0000    1.0000      2514\n     Neutral     1.0000    1.0000    1.0000      1303\n    Positive     1.0000    1.0000    1.0000      2183\n\n    accuracy                         1.0000      6000\n   macro avg     1.0000    1.0000    1.0000      6000\nweighted avg     1.0000    1.0000    1.0000      6000\n",
+                    "confusion_matrix": [
+                        [
+                            2514,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1303,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            2183
+                        ]
+                    ],
+                    "classes": [
+                        "Negative",
+                        "Neutral",
+                        "Positive"
+                    ]
+                }
+            },
+            "hyperparameter_tuning": {
+                "best_params": {
+                    "clf__C": "0.5",
+                    "tfidf__max_features": "3000",
+                    "tfidf__ngram_range": "(1, 1)"
+                },
+                "best_cv_score": 1.0,
+                "tuned_test_accuracy": 1.0,
+                "tuned_test_f1_macro": 1.0
+            }
+        },
+        "complaint_type": {
+            "best_algorithm": "MultinomialNB",
+            "classes": [
+                "Billing",
+                "Customer Service",
+                "Delivery",
+                "Packaging",
+                "Pricing",
+                "Product Quality",
+                "Returns & Refunds",
+                "Technical Issue"
+            ],
+            "test_accuracy": 1.0,
+            "all_models": {
+                "MultinomialNB": {
+                    "cv_mean_accuracy": 1.0,
+                    "cv_std_accuracy": 0.0,
+                    "test_accuracy": 1.0,
+                    "test_precision_macro": 1.0,
+                    "test_recall_macro": 1.0,
+                    "test_f1_macro": 1.0,
+                    "test_f1_weighted": 1.0,
+                    "fit_time_seconds": 1.4,
+                    "classification_report": "                   precision    recall  f1-score   support\n\n          Billing     1.0000    1.0000    1.0000       597\n Customer Service     1.0000    1.0000    1.0000       833\n         Delivery     1.0000    1.0000    1.0000      1089\n        Packaging     1.0000    1.0000    1.0000       423\n          Pricing     1.0000    1.0000    1.0000       390\n  Product Quality     1.0000    1.0000    1.0000      1205\nReturns & Refunds     1.0000    1.0000    1.0000       625\n  Technical Issue     1.0000    1.0000    1.0000       838\n\n         accuracy                         1.0000      6000\n        macro avg     1.0000    1.0000    1.0000      6000\n     weighted avg     1.0000    1.0000    1.0000      6000\n",
+                    "confusion_matrix": [
+                        [
+                            597,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            833,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1089,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            423,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            390,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1205,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            625,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            838
+                        ]
+                    ],
+                    "classes": [
+                        "Billing",
+                        "Customer Service",
+                        "Delivery",
+                        "Packaging",
+                        "Pricing",
+                        "Product Quality",
+                        "Returns & Refunds",
+                        "Technical Issue"
+                    ]
+                },
+                "LogisticRegression": {
+                    "cv_mean_accuracy": 1.0,
+                    "cv_std_accuracy": 0.0,
+                    "test_accuracy": 1.0,
+                    "test_precision_macro": 1.0,
+                    "test_recall_macro": 1.0,
+                    "test_f1_macro": 1.0,
+                    "test_f1_weighted": 1.0,
+                    "fit_time_seconds": 2.32,
+                    "classification_report": "                   precision    recall  f1-score   support\n\n          Billing     1.0000    1.0000    1.0000       597\n Customer Service     1.0000    1.0000    1.0000       833\n         Delivery     1.0000    1.0000    1.0000      1089\n        Packaging     1.0000    1.0000    1.0000       423\n          Pricing     1.0000    1.0000    1.0000       390\n  Product Quality     1.0000    1.0000    1.0000      1205\nReturns & Refunds     1.0000    1.0000    1.0000       625\n  Technical Issue     1.0000    1.0000    1.0000       838\n\n         accuracy                         1.0000      6000\n        macro avg     1.0000    1.0000    1.0000      6000\n     weighted avg     1.0000    1.0000    1.0000      6000\n",
+                    "confusion_matrix": [
+                        [
+                            597,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            833,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1089,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            423,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            390,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1205,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            625,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            838
+                        ]
+                    ],
+                    "classes": [
+                        "Billing",
+                        "Customer Service",
+                        "Delivery",
+                        "Packaging",
+                        "Pricing",
+                        "Product Quality",
+                        "Returns & Refunds",
+                        "Technical Issue"
+                    ]
+                },
+                "LinearSVC": {
+                    "cv_mean_accuracy": 1.0,
+                    "cv_std_accuracy": 0.0,
+                    "test_accuracy": 1.0,
+                    "test_precision_macro": 1.0,
+                    "test_recall_macro": 1.0,
+                    "test_f1_macro": 1.0,
+                    "test_f1_weighted": 1.0,
+                    "fit_time_seconds": 5.15,
+                    "classification_report": "                   precision    recall  f1-score   support\n\n          Billing     1.0000    1.0000    1.0000       597\n Customer Service     1.0000    1.0000    1.0000       833\n         Delivery     1.0000    1.0000    1.0000      1089\n        Packaging     1.0000    1.0000    1.0000       423\n          Pricing     1.0000    1.0000    1.0000       390\n  Product Quality     1.0000    1.0000    1.0000      1205\nReturns & Refunds     1.0000    1.0000    1.0000       625\n  Technical Issue     1.0000    1.0000    1.0000       838\n\n         accuracy                         1.0000      6000\n        macro avg     1.0000    1.0000    1.0000      6000\n     weighted avg     1.0000    1.0000    1.0000      6000\n",
+                    "confusion_matrix": [
+                        [
+                            597,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            833,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1089,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            423,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            390,
+                            0,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1205,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            625,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            838
+                        ]
+                    ],
+                    "classes": [
+                        "Billing",
+                        "Customer Service",
+                        "Delivery",
+                        "Packaging",
+                        "Pricing",
+                        "Product Quality",
+                        "Returns & Refunds",
+                        "Technical Issue"
+                    ]
+                }
+            }
+        },
+        "priority_traditional": {
+            "best_algorithm": "MultinomialNB",
+            "classes": [
+                "High",
+                "Low",
+                "Medium"
+            ],
+            "test_accuracy": 0.47783333333333333,
+            "all_models": {
+                "MultinomialNB": {
+                    "cv_mean_accuracy": 0.48612500000000003,
+                    "cv_std_accuracy": 0.006609914690994301,
+                    "test_accuracy": 0.47783333333333333,
+                    "test_precision_macro": 0.45418838999527383,
+                    "test_recall_macro": 0.4795574589907085,
+                    "test_f1_macro": 0.4482848947966163,
+                    "test_f1_weighted": 0.4470691404703108,
+                    "fit_time_seconds": 2.23,
+                    "classification_report": "              precision    recall  f1-score   support\n\n        High     0.5026    0.6448    0.5649      1962\n         Low     0.4924    0.6292    0.5525      2017\n      Medium     0.3675    0.1648    0.2275      2021\n\n    accuracy                         0.4778      6000\n   macro avg     0.4542    0.4796    0.4483      6000\nweighted avg     0.4537    0.4778    0.4471      6000\n",
+                    "confusion_matrix": [
+                        [
+                            1265,
+                            423,
+                            274
+                        ],
+                        [
+                            449,
+                            1269,
+                            299
+                        ],
+                        [
+                            803,
+                            885,
+                            333
+                        ]
+                    ],
+                    "classes": [
+                        "High",
+                        "Low",
+                        "Medium"
+                    ]
+                },
+                "LogisticRegression": {
+                    "cv_mean_accuracy": 0.47837499999999994,
+                    "cv_std_accuracy": 0.007869817518708916,
+                    "test_accuracy": 0.4713333333333333,
+                    "test_precision_macro": 0.4495480555421783,
+                    "test_recall_macro": 0.47288300363925906,
+                    "test_f1_macro": 0.44524867355252407,
+                    "test_f1_weighted": 0.4440921865494694,
+                    "fit_time_seconds": 3.53,
+                    "classification_report": "              precision    recall  f1-score   support\n\n        High     0.5041    0.6203    0.5562      1962\n         Low     0.4814    0.6232    0.5432      2017\n      Medium     0.3631    0.1752    0.2363      2021\n\n    accuracy                         0.4713      6000\n   macro avg     0.4495    0.4729    0.4452      6000\nweighted avg     0.4490    0.4713    0.4441      6000\n",
+                    "confusion_matrix": [
+                        [
+                            1217,
+                            447,
+                            298
+                        ],
+                        [
+                            437,
+                            1257,
+                            323
+                        ],
+                        [
+                            760,
+                            907,
+                            354
+                        ]
+                    ],
+                    "classes": [
+                        "High",
+                        "Low",
+                        "Medium"
+                    ]
+                },
+                "LinearSVC": {
+                    "cv_mean_accuracy": 0.47416666666666674,
+                    "cv_std_accuracy": 0.005278691441383309,
+                    "test_accuracy": 0.4658333333333333,
+                    "test_precision_macro": 0.444638743289143,
+                    "test_recall_macro": 0.4673712036693158,
+                    "test_f1_macro": 0.4431753100651123,
+                    "test_f1_weighted": 0.442044099682383,
+                    "fit_time_seconds": 3.48,
+                    "classification_report": "              precision    recall  f1-score   support\n\n        High     0.5010    0.6147    0.5521      1962\n         Low     0.4798    0.6014    0.5338      2017\n      Medium     0.3531    0.1860    0.2437      2021\n\n    accuracy                         0.4658      6000\n   macro avg     0.4446    0.4674    0.4432      6000\nweighted avg     0.4441    0.4658    0.4420      6000\n",
+                    "confusion_matrix": [
+                        [
+                            1206,
+                            435,
+                            321
+                        ],
+                        [
+                            436,
+                            1213,
+                            368
+                        ],
+                        [
+                            765,
+                            880,
+                            376
+                        ]
+                    ],
+                    "classes": [
+                        "High",
+                        "Low",
+                        "Medium"
+                    ]
+                }
+            }
+        },
+        "priority_ann": {
+            "architecture": "Feed-Forward ANN (Dense 128 -> BatchNorm -> Dropout 0.3 -> Dense 64 -> BatchNorm -> Dropout 0.2 -> Dense 3 Softmax)",
+            "test_accuracy": 0.47099998593330383,
+            "test_f1_macro": 0.4332975788861752,
+            "test_loss": 1.055203914642334,
+            "classes": [
+                "High",
+                "Low",
+                "Medium"
+            ]
+        }
+    }
+}
